@@ -23,7 +23,7 @@ On Linux machines missing browser libraries, use `npx playwright install --with-
 
 Both rejection tests require the exact alert, the login button and no inventory. Success means three passing tests and exit code 0 from **npm test**. A browser launch or connection failure is an environment failure. Inspect the first error and any screenshot in failures/ before classifying a failure. Run npm test again to check repeatability.
 
-**npm run check** only tests the assertion logic using synthetic states, including incorrect rejection text and partial navigation. It makes no requests. The optional GitHub Actions workflow can be run manually from Actions after publishing the repository.
+**npm run check** only tests the assertion logic using synthetic states, including incorrect rejection text and partial navigation. It makes no requests. The optional GitHub Actions workflow runs on push and can also be run manually from Actions after publishing the repository.
 
 ## Optional evidence run
 
@@ -33,4 +33,3 @@ AI assistance was used to write the checks and documentation. Login expectations
 If Chromium is unavailable, set USE_CHROME=1 in your shell to use installed Google Chrome instead. The browser still starts with a clean temporary profile.
 
 On Windows with Node.js installed, extract the ZIP and double-click Run-QA.cmd to install dependencies, test login and collect evidence. It uses installed Chrome if available. Inspect the output before sharing.
-
